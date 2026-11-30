@@ -1,93 +1,80 @@
 Vėjo gūsių įspėjimai ≥8 Bft
-Laikotarpis: 11.29 08:00 – 11.30 13:00 (LT laiku)
+Laikotarpis: 11.30 08:00 – 12.01 13:00 (LT laiku)
 
 Airija:
-  • 11.29 08:00 – 11.30 13:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 12 Bft (34 m/s)
+  • 11.30 08:00 – 12.01 13:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 12 Bft (34 m/s)
       Airija – didžioji dalis
-        Tralee – 12 Bft, 11.29 08:00–11.30 13:00
-        Dublinas – 11 Bft, 11.29 09:00–11.30 13:00
-        Limerikas – 10 Bft, 11.29 21:00–11.30 13:00
-        Korkas – 10 Bft, 11.29 23:00–11.30 13:00
-        Mayo (Castlebar) – 10 Bft, 11.30 00:00–13:00
-        Waterfordas – 10 Bft, 11.30 01:00–13:00
-      +10 kitos vietos
-Vokietija:
-  • 11.29 08:00 – 11.30 04:00 (prasideda anksčiau) — gūsiai iki 12 Bft (33 m/s)
-      Rytų Vokietija
-        Drezdenas – 12 Bft, 11.29 08:00–11.30 04:00
+        Tralee – 12 Bft, 11.30 08:00–12.01 13:00
+        Dublinas – 10 Bft, 11.30 08:00–12.01 13:00
+        Limerikas – 10 Bft, 11.30 08:00–12.01 13:00
+        Derry – 9 Bft, 11.30 08:00–12.01 08:00
+        Golvėjus – 9 Bft, 11.30 08:00–13:00
+        Korkas – 9 Bft, 11.30 08:00–12.01 13:00
+      +9 kitos vietos
 Škotija:
-  • 11.29 08:00 – 11.30 13:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 11 Bft (29 m/s)
+  • 11.30 08:00 – 12.01 12:00 (prasideda anksčiau) — gūsiai iki 11 Bft (31 m/s)
       Škotija – didžioji dalis
-        Fort William – 11 Bft, 11.29 08:00–11.30 13:00
-        Invernesas – 10 Bft, 11.29 08:00–11.30 13:00
-        Ayr – 10 Bft, 11.29 12:00–11.30 13:00
-        A9 Drumochter – 10 Bft, 11.30 04:00–13:00
-        Cairnryan – 10 Bft, 11.30 04:00–13:00
-        M74 Beattock – 10 Bft, 11.30 05:00–13:00
+        Fort William – 11 Bft, 11.30 08:00–12.01 12:00
+        Invernesas – 11 Bft, 11.30 08:00–12.01 12:00
+        A9 Drumochter – 10 Bft, 11.30 08:00–12.01 12:00
+        Ayr – 10 Bft, 11.30 08:00–12.01 06:00
+        Cairnryan – 10 Bft, 11.30 08:00–12.01 08:00
+        M74 Beattock – 10 Bft, 11.30 08:00–12.01 10:00
       +11 kitos vietos
-Velsas:
-  • 11.29 14:00 – 11.29 15:00 — gūsiai iki 8 Bft (18 m/s)
-      Rytų Velsas
-        Newtown – 8 Bft, 11.29 14:00–15:00
-  • 11.30 03:00 – 11.30 13:00 (tęsiasi ir vėliau) — gūsiai iki 11 Bft (29 m/s)
-      Velsas – didžioji dalis
-        Bangoras – 11 Bft, 11.30 04:00–13:00
-        Holyhead – 10 Bft, 11.30 03:00–13:00
-        Fishguard – 9 Bft, 11.30 05:00–13:00
-        Newtown – 9 Bft, 11.30 05:00–13:00
-        Aberystwyth – 9 Bft, 11.30 06:00–13:00
-        A55 Deeside – 9 Bft, 11.30 08:00–13:00
-      +3 kitos vietos
 Anglija:
-  • 11.29 13:00 – 11.29 15:00 — gūsiai iki 9 Bft (23 m/s)
+  • 11.30 08:00 – 12.01 13:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 11 Bft (29 m/s)
       Šiaurės Anglija
-        M6 Shap – 9 Bft, 11.29 13:00–15:00
-  • 11.30 05:00 – 11.30 13:00 (tęsiasi ir vėliau) — gūsiai iki 10 Bft (28 m/s)
-      Šiaurės Anglija
-        Karlailas – 10 Bft, 11.30 05:00–13:00
-        M6 Shap – 10 Bft, 11.30 07:00–13:00
-        Niukaslas – 8 Bft, 11.30 10:00–13:00
-        Teesside – 8 Bft, 11.30 10:00–13:00
+        M6 Shap – 11 Bft, 11.30 08:00–12.01 13:00
+        Karlailas – 10 Bft, 11.30 08:00–12.01 09:00
+        Niukaslas – 8 Bft, 11.30 11:00–20:00
+        Teesside – 8 Bft, 11.30 11:00–12.01 13:00
       Pietvakarių Anglija
-        Kornvalis – 9 Bft, 11.30 09:00–13:00
+        Kornvalis – 10 Bft, 11.30 11:00–12.01 13:00
       Centrinė Anglija
-        Mančesteris – 8 Bft, 11.30 08:00–13:00
-      +2 kitos vietos
-Italija:
-  • 11.29 08:00 – 11.30 13:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 10 Bft (26 m/s)
-      Pietryčių Italija
-        Salernas – 10 Bft, 11.29 08:00–19:00
-        Katanija – 9 Bft, 11.29 09:00–19:00
-      Rytų Italija
-        Fodža – 9 Bft, 11.29 08:00–11.30 05:00
-      Centrinė Italija
-        Perudža – 9 Bft, 11.29 08:00–18:00
-        Peskara – 9 Bft, 11.29 08:00–17:00
-        Roma – 8 Bft, 11.29 08:00–13:00
+        Mančesteris – 8 Bft, 11.30 09:00–12.01 12:00
+      +8 kitos vietos
+Velsas:
+  • 11.30 08:00 – 12.01 13:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 10 Bft (28 m/s)
+      Velsas – didžioji dalis
+        Aberystwyth – 10 Bft, 11.30 08:00–12.01 13:00
+        Bangoras – 10 Bft, 11.30 08:00–12.01 13:00
+        Holyhead – 10 Bft, 11.30 08:00–12.01 13:00
+        Newtown – 10 Bft, 11.30 08:00–12.01 13:00
+        Fishguard – 9 Bft, 11.30 08:00–12.01 13:00
+        A55 Deeside – 9 Bft, 11.30 09:00–12.01 02:00
       +4 kitos vietos
+Italija:
+  • 11.30 08:00 – 11.30 23:00 (prasideda anksčiau) — gūsiai iki 9 Bft (23 m/s)
+      Šiaurės vakarų Italija
+        Genuja – 9 Bft, 11.30 08:00–23:00
 Lenkija:
-  • 11.29 14:00 – 11.30 13:00 (tęsiasi ir vėliau) — gūsiai iki 10 Bft (26 m/s)
+  • 11.30 08:00 – 11.30 13:00 (prasideda anksčiau) — gūsiai iki 9 Bft (22 m/s)
       Pietvakarių Lenkija
-        Legnica – 10 Bft, 11.29 14:00–11.30 13:00
-        Opolė – 8 Bft, 11.30 10:00–13:00
+        Legnica – 9 Bft, 11.30 08:00–13:00
+        Opolė – 8 Bft, 11.30 08:00–13:00
+  • 11.30 20:00 — gūsiai iki 8 Bft (17 m/s)
+      Pietvakarių Lenkija
+        Opolė – 8 Bft, 11.30 20:00
+  • 12.01 01:00 – 12.01 02:00 — gūsiai iki 8 Bft (18 m/s)
+      Pietvakarių Lenkija
+        Opolė – 8 Bft, 12.01 01:00–02:00
 Lamanšas:
-  • 11.30 08:00 – 11.30 13:00 (tęsiasi ir vėliau) — gūsiai iki 9 Bft (22 m/s)
+  • 11.30 09:00 – 12.01 13:00 (tęsiasi ir vėliau) — gūsiai iki 9 Bft (23 m/s)
       Vakarinis Lamanšas
-        Laimo įlanka – 9 Bft, 11.30 08:00–13:00
-        Ušantas – 9 Bft, 11.30 08:00–13:00
-        Roskofas–Plimutas – 9 Bft, 11.30 09:00–13:00
-        Normandijos salos – 8 Bft, 11.30 10:00–13:00
-        Šerbūras–Pulas – 8 Bft, 11.30 11:00–13:00
-        Le Havras–Portsmutas – 8 Bft, 11.30 12:00–13:00
-Austrija:
-  • 11.29 13:00 – 11.29 18:00 — gūsiai iki 8 Bft (18 m/s)
-      Rytų Austrija
-        Viener Noištatas – 8 Bft, 11.29 13:00–18:00
-Danija:
-  • 11.29 08:00 – 11.29 14:00 (prasideda anksčiau) — gūsiai iki 8 Bft (19 m/s)
-      Pietų Danija
-        Didžiojo Belto tiltas – 8 Bft, 11.29 08:00–14:00
-      Šiaurės Danija
-        Frederikshavnas – 8 Bft, 11.29 08:00–13:00
+        Ušantas – 9 Bft, 11.30 09:00–12.01 08:00
+        Laimo įlanka – 9 Bft, 11.30 10:00–12.01 13:00
+        Roskofas–Plimutas – 9 Bft, 11.30 10:00–12.01 13:00
+        Šerbūras–Pulas – 9 Bft, 11.30 11:00–12.01 13:00
+        Normandijos salos – 8 Bft, 11.30 11:00–12.01 12:00
+        Le Havras–Portsmutas – 8 Bft, 11.30 13:00–12.01 13:00
+      +4 kitos vietos
+Ispanija:
+  • 11.30 15:00 — gūsiai iki 8 Bft (18 m/s)
+      Šiaurės rytų Ispanija
+        Barselona – 8 Bft, 11.30 15:00
+Prancūzija:
+  • 12.01 10:00 — gūsiai iki 8 Bft (17 m/s)
+      Šiaurės vakarų Prancūzija
+        Šerbūras – 8 Bft, 12.01 10:00
 
-Be įspėjimų: Ispanija, Prancūzija, Nyderlandai, Belgija, Liuksemburgas, Šveicarija, Lietuva
+Be įspėjimų: Nyderlandai, Belgija, Liuksemburgas, Vokietija, Austrija, Šveicarija, Danija, Lietuva
