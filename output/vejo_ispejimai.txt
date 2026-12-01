@@ -1,75 +1,43 @@
-Vėjo gūsių įspėjimai ≥8 Bft
-Laikotarpis: 12.01 08:00 – 12.02 13:00 (LT laiku)
+Vėjo gūsių įspėjimai ≥9 Bft
+Laikotarpis: 12.01 14:00 – 12.02 14:00 (LT laiku)
 
 Airija:
-  • 12.01 08:00 – 12.01 18:00 (prasideda anksčiau) — gūsiai iki 11 Bft (32 m/s)
-      Airija – didžioji dalis
-        Tralee – 11 Bft, 12.01 08:00–16:00
-        Korkas – 9 Bft, 12.01 08:00–17:00
-        Limerikas – 9 Bft, 12.01 08:00–17:00
-        Dublinas – 9 Bft, 12.01 11:00–18:00
-        Rosslare – 8 Bft, 12.01 13:00–18:00
-        Waterfordas – 8 Bft, 12.01 13:00–17:00
-Škotija:
-  • 12.01 08:00 – 12.01 22:00 (prasideda anksčiau) — gūsiai iki 10 Bft (28 m/s)
-      Škotija – didžioji dalis
-        Fort William – 10 Bft, 12.01 08:00–12:00
-        Ullapool – 10 Bft, 12.01 08:00–12:00
-        A9 Drumochter – 9 Bft, 12.01 08:00–13:00
-        Invernesas – 9 Bft, 12.01 08:00–10:00
-        M74 Beattock – 9 Bft, 12.01 10:00–22:00
-        Cairnryan – 8 Bft, 12.01 08:00–16:00
-      +3 kitos vietos
+  • 12.01 14:00 – 12.01 16:00 (prasideda anksčiau) — gūsiai iki 11 Bft (30 m/s)
+      Pietvakarių Airija
+        Tralee – 11 Bft, 12.01 14:00–16:00
+        Limerikas – 9 Bft, 12.01 14:00–16:00
+      Pietų Airija
+        Korkas – 9 Bft, 12.01 14:00–16:00
+      Rytų Airija
+        Dublinas – 9 Bft, 12.01 15:00–16:00
 Anglija:
-  • 12.01 08:00 – 12.02 09:00 (prasideda anksčiau) — gūsiai iki 10 Bft (25 m/s)
+  • 12.01 14:00 – 12.02 00:00 — gūsiai iki 10 Bft (25 m/s)
       Šiaurės Anglija
-        M6 Shap – 10 Bft, 12.01 08:00–12.02 02:00
-        Karlailas – 9 Bft, 12.01 15:00–22:00
-        Niukaslas – 9 Bft, 12.01 18:00–22:00
-      Pietvakarių Anglija
-        Kornvalis – 8 Bft, 12.01 08:00–12.02 06:00
-        Plymutas – 8 Bft, 12.01 08:00–12.02 09:00
-      Pietryčių Anglija
-        Doveris – 8 Bft, 12.01 12:00–16:00
-      +2 kitos vietos
+        M6 Shap – 10 Bft, 12.01 14:00–12.02 00:00
+        Karlailas – 10 Bft, 12.01 16:00–21:00
+        Niukaslas – 9 Bft, 12.01 18:00–20:00
 Velsas:
-  • 12.01 08:00 (prasideda anksčiau) — gūsiai iki 8 Bft (17 m/s)
-      Šiaurės Velsas
-        Bangoras – 8 Bft, 12.01 08:00
-  • 12.01 12:00 – 12.02 04:00 — gūsiai iki 10 Bft (26 m/s)
+  • 12.01 14:00 – 12.02 01:00 — gūsiai iki 10 Bft (26 m/s)
       Velsas – didžioji dalis
-        Newtown – 10 Bft, 12.01 13:00–12.02 03:00
-        Bangoras – 9 Bft, 12.01 12:00–12.02 00:00
-        Brecon – 9 Bft, 12.01 13:00–12.02 04:00
-        Holyhead – 9 Bft, 12.01 13:00–22:00
-        A55 Deeside – 9 Bft, 12.01 14:00–12.02 00:00
-        Aberystwyth – 9 Bft, 12.01 14:00–12.02 02:00
-      +2 kitos vietos
+        Newtown – 10 Bft, 12.01 14:00–12.02 01:00
+        A55 Deeside – 10 Bft, 12.01 15:00–20:00
+        Bangoras – 10 Bft, 12.01 15:00–21:00
+        Brecon – 9 Bft, 12.01 14:00–18:00
+        Aberystwyth – 9 Bft, 12.01 15:00–12.02 00:00
+        Holyhead – 9 Bft, 12.01 15:00–19:00
+      +1 kitos vietos
+Škotija:
+  • 12.01 14:00 – 12.01 20:00 — gūsiai iki 9 Bft (23 m/s)
+      Pietryčių Škotija
+        Edinburgas – 9 Bft, 12.01 14:00–16:00
+        M74 Beattock – 9 Bft, 12.01 17:00–20:00
+      Pietų Škotija
+        Cairnryan – 9 Bft, 12.01 16:00–17:00
 Lamanšas:
-  • 12.01 08:00 – 12.02 13:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 9 Bft (22 m/s)
+  • 12.01 14:00 – 12.01 15:00 (prasideda anksčiau) — gūsiai iki 9 Bft (21 m/s)
       Rytinis Lamanšas
-        Doverio sąsiauris – 9 Bft, 12.01 08:00–12.02 13:00
-        Bulonė–Folkstonas – 8 Bft, 12.01 08:00–12.02 01:00
+        Doverio sąsiauris – 9 Bft, 12.01 14:00–15:00
       Vakarinis Lamanšas
-        Laimo įlanka – 9 Bft, 12.01 08:00–12.02 13:00
-        Le Havras–Portsmutas – 9 Bft, 12.01 08:00–12.02 13:00
-        Roskofas–Plimutas – 9 Bft, 12.01 08:00–12.02 13:00
-        Šerbūras–Pulas – 9 Bft, 12.01 08:00–12.02 13:00
-      +4 kitos vietos
-Prancūzija:
-  • 12.01 13:00 — gūsiai iki 8 Bft (18 m/s)
-      Šiaurės vakarų Prancūzija
-        Šerbūras – 8 Bft, 12.01 13:00
-Italija:
-  • 12.01 11:00 – 12.01 16:00 — gūsiai iki 8 Bft (18 m/s)
-      Šiaurės vakarų Italija
-        Genuja – 8 Bft, 12.01 11:00–16:00
-Lenkija:
-  • 12.01 08:00 – 12.01 11:00 (prasideda anksčiau) — gūsiai iki 8 Bft (18 m/s)
-      Pietvakarių Lenkija
-        Opolė – 8 Bft, 12.01 08:00–11:00
-  • 12.02 04:00 – 12.02 11:00 — gūsiai iki 8 Bft (18 m/s)
-      Pietvakarių Lenkija
-        Legnica – 8 Bft, 12.02 04:00–11:00
+        Šerbūras–Pulas – 9 Bft, 12.01 14:00
 
-Be įspėjimų: Ispanija, Nyderlandai, Belgija, Liuksemburgas, Vokietija, Austrija, Šveicarija, Danija, Lietuva
+Be įspėjimų: Ispanija, Prancūzija, Nyderlandai, Belgija, Liuksemburgas, Vokietija, Austrija, Šveicarija, Italija, Danija, Lenkija, Lietuva
