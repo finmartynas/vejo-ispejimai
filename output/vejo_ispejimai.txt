@@ -1,43 +1,4 @@
 Vėjo gūsių įspėjimai ≥9 Bft
-Laikotarpis: 12.01 14:00 – 12.02 07:00 (LT laiku)
+Laikotarpis: 12.02 07:00 – 12.02 14:00 (LT laiku)
 
-Airija:
-  • 12.01 14:00 – 12.01 16:00 (prasideda anksčiau) — gūsiai iki 11 Bft (30 m/s)
-      Pietvakarių Airija
-        Tralee – 11 Bft, 12.01 14:00–16:00
-        Limerikas – 9 Bft, 12.01 14:00–16:00
-      Pietų Airija
-        Korkas – 9 Bft, 12.01 14:00–16:00
-      Rytų Airija
-        Dublinas – 9 Bft, 12.01 15:00–16:00
-Anglija:
-  • 12.01 14:00 – 12.02 00:00 — gūsiai iki 10 Bft (25 m/s)
-      Šiaurės Anglija
-        M6 Shap – 10 Bft, 12.01 14:00–12.02 00:00
-        Karlailas – 10 Bft, 12.01 16:00–21:00
-        Niukaslas – 9 Bft, 12.01 18:00–20:00
-Velsas:
-  • 12.01 14:00 – 12.02 01:00 — gūsiai iki 10 Bft (26 m/s)
-      Velsas – didžioji dalis
-        Newtown – 10 Bft, 12.01 14:00–12.02 01:00
-        A55 Deeside – 10 Bft, 12.01 15:00–20:00
-        Bangoras – 10 Bft, 12.01 15:00–21:00
-        Brecon – 9 Bft, 12.01 14:00–18:00
-        Aberystwyth – 9 Bft, 12.01 15:00–12.02 00:00
-        Holyhead – 9 Bft, 12.01 15:00–19:00
-      +1 kitos vietos
-Škotija:
-  • 12.01 14:00 – 12.01 20:00 — gūsiai iki 9 Bft (23 m/s)
-      Pietryčių Škotija
-        Edinburgas – 9 Bft, 12.01 14:00–16:00
-        M74 Beattock – 9 Bft, 12.01 17:00–20:00
-      Pietų Škotija
-        Cairnryan – 9 Bft, 12.01 16:00–17:00
-Lamanšas:
-  • 12.01 14:00 – 12.01 15:00 (prasideda anksčiau) — gūsiai iki 9 Bft (21 m/s)
-      Rytinis Lamanšas
-        Doverio sąsiauris – 9 Bft, 12.01 14:00–15:00
-      Vakarinis Lamanšas
-        Šerbūras–Pulas – 9 Bft, 12.01 14:00
-
-Be įspėjimų: Ispanija, Prancūzija, Nyderlandai, Belgija, Liuksemburgas, Vokietija, Austrija, Šveicarija, Italija, Danija, Lenkija, Lietuva
+Laikotarpiu vėjo gūsiai nesieks 9 Bft nė viename regione.
