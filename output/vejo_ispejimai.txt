@@ -1,4 +1,33 @@
 Vėjo gūsių įspėjimai ≥9 Bft
-Laikotarpis: 12.04 07:00 – 12.04 14:00 (LT laiku)
+Laikotarpis: 12.04 14:00 – 12.07 07:00 (LT laiku)
 
-Laikotarpiu vėjo gūsiai nesieks 9 Bft nė viename regione.
+Airija:
+  • 12.05 13:00 – 12.05 17:00 — gūsiai iki 10 Bft (25 m/s)
+      Pietvakarių Airija
+        Tralee – 10 Bft, 12.05 13:00–17:00
+  • 12.06 19:00 — gūsiai iki 9 Bft (22 m/s)
+      Pietvakarių Airija
+        Tralee – 9 Bft, 12.06 19:00
+  • 12.06 23:00 – 12.07 01:00 — gūsiai iki 9 Bft (22 m/s)
+      Pietvakarių Airija
+        Tralee – 9 Bft, 12.06 23:00–12.07 01:00
+Škotija:
+  • 12.04 21:00 – 12.05 08:00 — gūsiai iki 9 Bft (23 m/s)
+      Centrinė Škotija
+        Fort William – 9 Bft, 12.04 21:00–12.05 05:00
+      Šiaurės Škotija
+        Ullapool – 9 Bft, 12.05 02:00–08:00
+        Invernesas – 9 Bft, 12.05 03:00–07:00
+Ispanija:
+  • 12.06 19:00 — gūsiai iki 9 Bft (22 m/s)
+      Pietryčių Ispanija
+        Alikantė – 9 Bft, 12.06 19:00
+Italija:
+  • 12.06 01:00 – 12.06 05:00 — gūsiai iki 9 Bft (22 m/s)
+      Šiaurės vakarų Italija
+        Genuja – 9 Bft, 12.06 01:00–05:00
+  • 12.06 09:00 — gūsiai iki 9 Bft (21 m/s)
+      Šiaurės vakarų Italija
+        Genuja – 9 Bft, 12.06 09:00
+
+Be įspėjimų: Anglija, Velsas, Prancūzija, Nyderlandai, Belgija, Liuksemburgas, Vokietija, Austrija, Šveicarija, Danija, Lenkija, Lietuva, Lamanšas
