@@ -1,9 +1,4 @@
 Vėjo gūsių įspėjimai ≥9 Bft
-Laikotarpis: 12.06 07:00 – 12.06 14:00 (LT laiku)
+Laikotarpis: 12.06 14:00 – 12.07 07:00 (LT laiku)
 
-Italija:
-  • 12.06 07:00 – 12.06 08:00 (prasideda anksčiau) — gūsiai iki 9 Bft (24 m/s)
-      Šiaurės vakarų Italija
-        Genuja – 9 Bft, 12.06 07:00–08:00
-
-Be įspėjimų: Škotija, Anglija, Velsas, Airija, Ispanija, Prancūzija, Nyderlandai, Belgija, Liuksemburgas, Vokietija, Austrija, Šveicarija, Danija, Lenkija, Lietuva, Lamanšas
+Laikotarpiu vėjo gūsiai nesieks 9 Bft nė viename regione.
