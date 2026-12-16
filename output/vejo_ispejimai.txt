@@ -1,4 +1,44 @@
 Vėjo gūsių įspėjimai ≥9 Bft
-Laikotarpis: 12.07 14:00 – 12.08 07:00 (LT laiku)
+Laikotarpis: 12.16 14:00 – 12.17 07:00 (LT laiku)
 
-Laikotarpiu vėjo gūsiai nesieks 9 Bft nė viename regione.
+Ispanija:
+  • 12.16 14:00 – 12.16 18:00 (prasideda anksčiau) — gūsiai iki 12 Bft (33 m/s)
+      Šiaurės Ispanija
+        Santanderis – 12 Bft, 12.16 14:00–18:00
+        Bilbao – 9 Bft, 12.16 14:00–16:00
+        Burgosas – 9 Bft, 12.16 14:00
+      Šiaurės vakarų Ispanija
+        Ourensas – 9 Bft, 12.16 14:00
+Airija:
+  • 12.16 23:00 – 12.17 07:00 (tęsiasi ir vėliau) — gūsiai iki 10 Bft (27 m/s)
+      Pietvakarių Airija
+        Tralee – 10 Bft, 12.16 23:00–12.17 07:00
+Lenkija:
+  • 12.16 14:00 – 12.16 15:00 — gūsiai iki 9 Bft (21 m/s)
+      Pietryčių Lenkija
+        Žešuvas – 9 Bft, 12.16 14:00–15:00
+  • 12.16 20:00 – 12.17 07:00 (tęsiasi ir vėliau) — gūsiai iki 10 Bft (27 m/s)
+      Pietryčių Lenkija
+        Žešuvas – 10 Bft, 12.16 20:00–12.17 07:00
+Prancūzija:
+  • 12.16 14:00 – 12.16 18:00 (prasideda anksčiau) — gūsiai iki 9 Bft (23 m/s)
+      Pietryčių Prancūzija
+        Grenoblis – 9 Bft, 12.16 14:00–18:00
+  • 12.17 03:00 – 12.17 06:00 — gūsiai iki 9 Bft (22 m/s)
+      Pietų Prancūzija
+        Monpeljė – 9 Bft, 12.17 03:00–06:00
+Vokietija:
+  • 12.17 05:00 — gūsiai iki 9 Bft (21 m/s)
+      Centrinė Vokietija
+        Erfurtas – 9 Bft, 12.17 05:00
+Lamanšas:
+  • 12.16 14:00 – 12.16 17:00 (prasideda anksčiau) — gūsiai iki 9 Bft (24 m/s)
+      Rytinis Lamanšas
+        Doveris–Kalė – 9 Bft, 12.16 14:00
+      Vakarinis Lamanšas
+        Laimo įlanka – 9 Bft, 12.16 14:00–15:00
+        Normandijos salos – 9 Bft, 12.16 14:00
+        Šerbūras–Pulas – 9 Bft, 12.16 14:00–16:00
+        Ušantas – 9 Bft, 12.16 16:00–17:00
+
+Be įspėjimų: Škotija, Anglija, Velsas, Nyderlandai, Belgija, Liuksemburgas, Austrija, Šveicarija, Italija, Danija, Lietuva
