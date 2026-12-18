@@ -1,50 +1,43 @@
 Vėjo gūsių įspėjimai ≥9 Bft
 Laikotarpis: 12.18 07:00 – 12.18 14:00 (LT laiku)
 
+Austrija:
+  • 12.18 07:00 – 12.18 14:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 12 Bft (35 m/s)
+      Rytų Austrija
+        Viener Noištatas – 12 Bft, 12.18 07:00–14:00
+      Pietų Austrija
+        Filachas – 10 Bft, 12.18 09:00–14:00
+      Pietryčių Austrija
+        Leobenas – 10 Bft, 12.18 11:00–14:00
 Ispanija:
   • 12.18 07:00 – 12.18 14:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 11 Bft (31 m/s)
-      Ispanija – didžioji dalis
+      Šiaurės Ispanija
         Soria – 11 Bft, 12.18 07:00–14:00
-        Barselona – 10 Bft, 12.18 07:00–14:00
         Burgosas – 10 Bft, 12.18 07:00–14:00
-        Mursija – 10 Bft, 12.18 08:00–13:00
         Logronjas – 9 Bft, 12.18 07:00
-        Ourensas – 9 Bft, 12.18 07:00–10:00
-      +6 kitos vietos
-Austrija:
-  • 12.18 08:00 – 12.18 14:00 (tęsiasi ir vėliau) — gūsiai iki 11 Bft (32 m/s)
-      Rytų Austrija
-        Viener Noištatas – 11 Bft, 12.18 08:00–14:00
-      Pietų Austrija
-        Filachas – 10 Bft, 12.18 10:00–14:00
-      Pietryčių Austrija
-        Leobenas – 9 Bft, 12.18 12:00–14:00
+        Pamplona – 9 Bft, 12.18 07:00
+      Šiaurės rytų Ispanija
+        Barselona – 10 Bft, 12.18 07:00–14:00
+      Šiaurės vakarų Ispanija
+        Ourensas – 9 Bft, 12.18 07:00–13:00
+      +5 kitos vietos
+Prancūzija:
+  • 12.18 07:00 – 12.18 11:00 (prasideda anksčiau) — gūsiai iki 11 Bft (29 m/s)
+      Pietryčių Prancūzija
+        Ajačas (Korsika) – 11 Bft, 12.18 07:00–11:00
+        Tulonas – 9 Bft, 12.18 07:00–08:00
 Lenkija:
   • 12.18 07:00 – 12.18 14:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 11 Bft (29 m/s)
       Pietryčių Lenkija
         Žešuvas – 11 Bft, 12.18 07:00–14:00
-Prancūzija:
-  • 12.18 07:00 – 12.18 14:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 10 Bft (28 m/s)
-      Pietryčių Prancūzija
-        Ajačas (Korsika) – 10 Bft, 12.18 07:00–12:00
-        Tulonas – 10 Bft, 12.18 07:00–10:00
-      Centrinė Prancūzija
-        Klermonas – 9 Bft, 12.18 14:00
-Italija:
-  • 12.18 07:00 – 12.18 14:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 10 Bft (25 m/s)
-      Centrinė Italija
-        Peskara – 10 Bft, 12.18 07:00–14:00
-        Roma – 9 Bft, 12.18 08:00–10:00
-      Šiaurės vakarų Italija
-        Livornas – 9 Bft, 12.18 07:00–10:00
 Lamanšas:
-  • 12.18 07:00 – 12.18 14:00 (prasideda anksčiau) — gūsiai iki 10 Bft (25 m/s)
+  • 12.18 07:00 – 12.18 14:00 (prasideda anksčiau) — gūsiai iki 10 Bft (26 m/s)
       Vakarinis Lamanšas
-        Šerbūras–Pulas – 10 Bft, 12.18 07:00–10:00
-        Le Havras–Portsmutas – 9 Bft, 12.18 07:00–12:00
+        Šerbūras–Pulas – 10 Bft, 12.18 07:00–09:00
+        Le Havras–Portsmutas – 9 Bft, 12.18 07:00–11:00
         Normandijos salos – 9 Bft, 12.18 07:00
       Rytinis Lamanšas
-        Djepas–Nyhavenas – 9 Bft, 12.18 09:00–14:00
+        Djepas–Nyhavenas – 9 Bft, 12.18 10:00–14:00
 Škotija:
   • 12.18 07:00 – 12.18 10:00 (prasideda anksčiau) — gūsiai iki 9 Bft (24 m/s)
       Rytų Škotija
@@ -52,8 +45,21 @@ Lamanšas:
       Šiaurės rytų Škotija
         Peterhead – 9 Bft, 12.18 07:00–10:00
 Airija:
-  • 12.18 07:00 – 12.18 09:00 (prasideda anksčiau) — gūsiai iki 9 Bft (23 m/s)
+  • 12.18 07:00 – 12.18 09:00 (prasideda anksčiau) — gūsiai iki 9 Bft (22 m/s)
       Pietvakarių Airija
         Tralee – 9 Bft, 12.18 07:00–09:00
+Vokietija:
+  • 12.18 11:00 – 12.18 12:00 — gūsiai iki 9 Bft (21 m/s)
+      Rytų Vokietija
+        Drezdenas – 9 Bft, 12.18 11:00–12:00
+Italija:
+  • 12.18 07:00 – 12.18 14:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 9 Bft (24 m/s)
+      Šiaurės vakarų Italija
+        Livornas – 9 Bft, 12.18 07:00–13:00
+      Centrinė Italija
+        Peskara – 9 Bft, 12.18 07:00–14:00
+        Roma – 9 Bft, 12.18 08:00–10:00
+      Šiaurės Italija
+        Riminis – 9 Bft, 12.18 12:00–14:00
 
-Be įspėjimų: Anglija, Velsas, Nyderlandai, Belgija, Liuksemburgas, Vokietija, Šveicarija, Danija, Lietuva
+Be įspėjimų: Anglija, Velsas, Nyderlandai, Belgija, Liuksemburgas, Šveicarija, Danija, Lietuva
