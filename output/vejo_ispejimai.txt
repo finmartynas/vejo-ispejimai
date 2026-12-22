@@ -1,48 +1,26 @@
 Vėjo gūsių įspėjimai ≥9 Bft
-Laikotarpis: 12.21 14:00 – 12.22 07:00 (LT laiku)
+Laikotarpis: 12.22 07:00 – 12.22 14:00 (LT laiku)
 
 Ispanija:
-  • 12.21 14:00 – 12.22 07:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 12 Bft (38 m/s)
+  • 12.22 07:00 – 12.22 14:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 12 Bft (38 m/s)
       Ispanija – didžioji dalis
-        Almerija – 12 Bft, 12.21 17:00–12.22 07:00
-        Soria – 12 Bft, 12.21 19:00–12.22 07:00
-        Chichonas – 12 Bft, 12.21 21:00–12.22 07:00
-        Ourensas – 12 Bft, 12.21 23:00–12.22 07:00
-        Santanderis – 12 Bft, 12.22 00:00–07:00
-        Uesca – 12 Bft, 12.22 05:00–07:00
-      +15 kitos vietos
-Prancūzija:
-  • 12.21 14:00 – 12.21 21:00 (prasideda anksčiau) — gūsiai iki 10 Bft (28 m/s)
-      Pietų Prancūzija
-        Monpeljė – 10 Bft, 12.21 16:00–21:00
-      Pietryčių Prancūzija
-        Tulonas – 9 Bft, 12.21 14:00–18:00
-  • 12.22 02:00 – 12.22 07:00 — gūsiai iki 9 Bft (22 m/s)
-      Centrinė Prancūzija
-        Klermonas – 9 Bft, 12.22 02:00–04:00
-      Pietų Prancūzija
-        Karkasonas – 9 Bft, 12.22 07:00
-Lenkija:
-  • 12.21 14:00 – 12.21 15:00 (prasideda anksčiau) — gūsiai iki 10 Bft (25 m/s)
-      Pietryčių Lenkija
-        Žešuvas – 10 Bft, 12.21 14:00–15:00
+        Almerija – 12 Bft, 12.22 07:00–14:00
+        Chichonas – 12 Bft, 12.22 07:00–14:00
+        Ourensas – 12 Bft, 12.22 07:00–14:00
+        Salamanka – 12 Bft, 12.22 07:00–14:00
+        Santanderis – 12 Bft, 12.22 07:00–14:00
+        Uesca – 12 Bft, 12.22 07:00–14:00
+      +21 kitos vietos
 Airija:
-  • 12.21 14:00 – 12.21 22:00 — gūsiai iki 9 Bft (23 m/s)
+  • 12.22 07:00 — gūsiai iki 9 Bft (22 m/s)
       Pietvakarių Airija
-        Tralee – 9 Bft, 12.21 14:00–22:00
-  • 12.22 02:00 – 12.22 07:00 — gūsiai iki 9 Bft (22 m/s)
-      Pietvakarių Airija
-        Tralee – 9 Bft, 12.22 02:00–07:00
-Lamanšas:
-  • 12.21 14:00 – 12.22 02:00 (prasideda anksčiau) — gūsiai iki 9 Bft (24 m/s)
-      Vakarinis Lamanšas
-        Normandijos salos – 9 Bft, 12.21 14:00–16:00
-        Laimo įlanka – 9 Bft, 12.21 15:00
-        Roskofas–Plimutas – 9 Bft, 12.21 15:00
-        Šerbūras–Pulas – 9 Bft, 12.21 15:00–18:00
-        Le Havras–Portsmutas – 9 Bft, 12.21 17:00–19:00
-      Rytinis Lamanšas
-        Djepas–Nyhavenas – 9 Bft, 12.21 19:00–20:00
-      +4 kitos vietos
+        Tralee – 9 Bft, 12.22 07:00
+Prancūzija:
+  • 12.22 08:00 – 12.22 14:00 (tęsiasi ir vėliau) — gūsiai iki 9 Bft (23 m/s)
+      Pietų Prancūzija
+        Karkasonas – 9 Bft, 12.22 08:00–09:00
+        Monpeljė – 9 Bft, 12.22 08:00–14:00
+      Pietvakarių Prancūzija
+        Po – 9 Bft, 12.22 12:00–14:00
 
-Be įspėjimų: Škotija, Anglija, Velsas, Nyderlandai, Belgija, Liuksemburgas, Vokietija, Austrija, Šveicarija, Italija, Danija, Lietuva
+Be įspėjimų: Škotija, Anglija, Velsas, Nyderlandai, Belgija, Liuksemburgas, Vokietija, Austrija, Šveicarija, Italija, Danija, Lenkija, Lietuva, Lamanšas
