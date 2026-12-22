@@ -1,26 +1,44 @@
 Vėjo gūsių įspėjimai ≥9 Bft
-Laikotarpis: 12.22 07:00 – 12.22 14:00 (LT laiku)
+Laikotarpis: 12.22 14:00 – 12.23 07:00 (LT laiku)
 
 Ispanija:
-  • 12.22 07:00 – 12.22 14:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 12 Bft (38 m/s)
+  • 12.22 14:00 – 12.23 07:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 12 Bft (34 m/s)
       Ispanija – didžioji dalis
-        Almerija – 12 Bft, 12.22 07:00–14:00
-        Chichonas – 12 Bft, 12.22 07:00–14:00
-        Ourensas – 12 Bft, 12.22 07:00–14:00
-        Salamanka – 12 Bft, 12.22 07:00–14:00
-        Santanderis – 12 Bft, 12.22 07:00–14:00
-        Uesca – 12 Bft, 12.22 07:00–14:00
-      +21 kitos vietos
+        Barselona – 12 Bft, 12.22 14:00–12.23 07:00
+        Uesca – 12 Bft, 12.22 14:00–12.23 07:00
+        Almerija – 11 Bft, 12.22 14:00–12.23 07:00
+        Burgosas – 11 Bft, 12.22 14:00–12.23 05:00
+        La Jonquera – 11 Bft, 12.22 14:00–12.23 07:00
+        Ourensas – 11 Bft, 12.22 14:00–12.23 07:00
+      +15 kitos vietos
 Airija:
-  • 12.22 07:00 — gūsiai iki 9 Bft (22 m/s)
-      Pietvakarių Airija
-        Tralee – 9 Bft, 12.22 07:00
+  • 12.22 18:00 – 12.23 07:00 (tęsiasi ir vėliau) — gūsiai iki 10 Bft (28 m/s)
+      Airija – didžioji dalis
+        Tralee – 10 Bft, 12.22 18:00–12.23 07:00
+        Sligo – 10 Bft, 12.22 21:00–12.23 00:00
+        Dublinas – 10 Bft, 12.23 02:00–07:00
+        Limerikas – 9 Bft, 12.22 22:00–12.23 00:00
+        Mayo (Castlebar) – 9 Bft, 12.22 23:00–12.23 04:00
 Prancūzija:
-  • 12.22 08:00 – 12.22 14:00 (tęsiasi ir vėliau) — gūsiai iki 9 Bft (23 m/s)
+  • 12.22 14:00 – 12.23 07:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 10 Bft (26 m/s)
       Pietų Prancūzija
-        Karkasonas – 9 Bft, 12.22 08:00–09:00
-        Monpeljė – 9 Bft, 12.22 08:00–14:00
+        Monpeljė – 10 Bft, 12.22 14:00–12.23 07:00
       Pietvakarių Prancūzija
-        Po – 9 Bft, 12.22 12:00–14:00
+        Po – 10 Bft, 12.22 14:00–12.23 05:00
+Škotija:
+  • 12.22 23:00 – 12.23 07:00 (tęsiasi ir vėliau) — gūsiai iki 9 Bft (24 m/s)
+      Škotija – didžioji dalis
+        Fort William – 9 Bft, 12.22 23:00–12.23 07:00
+        Invernesas – 9 Bft, 12.23 02:00–04:00
+        Ayr – 9 Bft, 12.23 03:00
+        Edinburgas – 9 Bft, 12.23 03:00–04:00
+Anglija:
+  • 12.23 03:00 – 12.23 07:00 (tęsiasi ir vėliau) — gūsiai iki 9 Bft (21 m/s)
+      Šiaurės Anglija
+        Karlailas – 9 Bft, 12.23 03:00–07:00
+Velsas:
+  • 12.23 03:00 – 12.23 07:00 (tęsiasi ir vėliau) — gūsiai iki 9 Bft (23 m/s)
+      Rytų Velsas
+        Newtown – 9 Bft, 12.23 03:00–07:00
 
-Be įspėjimų: Škotija, Anglija, Velsas, Nyderlandai, Belgija, Liuksemburgas, Vokietija, Austrija, Šveicarija, Italija, Danija, Lenkija, Lietuva, Lamanšas
+Be įspėjimų: Nyderlandai, Belgija, Liuksemburgas, Vokietija, Austrija, Šveicarija, Italija, Danija, Lenkija, Lietuva, Lamanšas
