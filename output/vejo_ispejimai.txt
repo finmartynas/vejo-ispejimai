@@ -1,60 +1,60 @@
 Vėjo gūsių įspėjimai ≥9 Bft
 Laikotarpis: 12.23 07:00 – 12.23 14:00 (LT laiku)
 
+Ispanija:
+  • 12.23 07:00 – 12.23 14:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 12 Bft (33 m/s)
+      Ispanija – didžioji dalis
+        Barselona – 12 Bft, 12.23 07:00–14:00
+        Salamanka – 10 Bft, 12.23 07:00–11:00
+        Soria – 10 Bft, 12.23 07:00–14:00
+        Uesca – 10 Bft, 12.23 07:00–14:00
+        Almerija – 9 Bft, 12.23 07:00–12:00
+        La Jonquera – 9 Bft, 12.23 07:00–14:00
+      +1 kitos vietos
 Airija:
   • 12.23 07:00 – 12.23 14:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 11 Bft (32 m/s)
       Airija – didžioji dalis
         Dublinas – 11 Bft, 12.23 07:00–14:00
         Tralee – 11 Bft, 12.23 07:00–14:00
-        Mayo (Castlebar) – 10 Bft, 12.23 09:00–14:00
-        Sligo – 10 Bft, 12.23 09:00–14:00
         Derry – 9 Bft, 12.23 09:00–14:00
-        Clare (Ennis) – 9 Bft, 12.23 11:00–14:00
+        Mayo (Castlebar) – 9 Bft, 12.23 09:00–14:00
+        Sligo – 9 Bft, 12.23 09:00–14:00
+        Limerikas – 9 Bft, 12.23 11:00–14:00
       +4 kitos vietos
-Ispanija:
-  • 12.23 07:00 – 12.23 14:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 11 Bft (29 m/s)
-      Ispanija – didžioji dalis
-        Soria – 11 Bft, 12.23 07:00–14:00
-        Barselona – 10 Bft, 12.23 07:00–14:00
-        Salamanka – 10 Bft, 12.23 07:00–14:00
-        Uesca – 10 Bft, 12.23 07:00–14:00
-        Kaseresas – 9 Bft, 12.23 07:00
-        La Jonquera – 9 Bft, 12.23 07:00–14:00
-      +3 kitos vietos
 Škotija:
-  • 12.23 07:00 – 12.23 14:00 (tęsiasi ir vėliau) — gūsiai iki 10 Bft (26 m/s)
+  • 12.23 07:00 – 12.23 14:00 (tęsiasi ir vėliau) — gūsiai iki 10 Bft (27 m/s)
       Škotija – didžioji dalis
         Fort William – 10 Bft, 12.23 07:00–14:00
+        Invernesas – 10 Bft, 12.23 07:00–14:00
         Ayr – 10 Bft, 12.23 13:00–14:00
-        Invernesas – 9 Bft, 12.23 07:00–14:00
+        Oban – 10 Bft, 12.23 13:00–14:00
+        Stirling – 9 Bft, 12.23 07:00–14:00
         Ullapool – 9 Bft, 12.23 10:00
-        Glazgas – 9 Bft, 12.23 13:00–14:00
-        Oban – 9 Bft, 12.23 13:00–14:00
       +3 kitos vietos
 Anglija:
-  • 12.23 09:00 – 12.23 14:00 (tęsiasi ir vėliau) — gūsiai iki 10 Bft (27 m/s)
+  • 12.23 08:00 – 12.23 14:00 (tęsiasi ir vėliau) — gūsiai iki 10 Bft (27 m/s)
       Šiaurės Anglija
-        Karlailas – 10 Bft, 12.23 11:00–14:00
+        Karlailas – 10 Bft, 12.23 08:00–14:00
         Teesside – 10 Bft, 12.23 12:00–14:00
-        M6 Shap – 9 Bft, 12.23 09:00–14:00
-        Lidsas – 9 Bft, 12.23 11:00–14:00
+        M6 Shap – 9 Bft, 12.23 08:00–14:00
+        Lidsas – 9 Bft, 12.23 10:00–13:00
         Niukaslas – 9 Bft, 12.23 14:00
       Centrinė Anglija
-        Mančesteris – 9 Bft, 12.23 11:00–14:00
+        Mančesteris – 9 Bft, 12.23 10:00–14:00
 Velsas:
-  • 12.23 08:00 – 12.23 14:00 (tęsiasi ir vėliau) — gūsiai iki 10 Bft (25 m/s)
+  • 12.23 08:00 – 12.23 14:00 (tęsiasi ir vėliau) — gūsiai iki 10 Bft (26 m/s)
       Rytų Velsas
         Newtown – 10 Bft, 12.23 08:00–14:00
       Šiaurės rytų Velsas
         A55 Deeside – 9 Bft, 12.23 14:00
 Prancūzija:
-  • 12.23 07:00 – 12.23 14:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 10 Bft (26 m/s)
+  • 12.23 07:00 – 12.23 14:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 10 Bft (27 m/s)
       Pietų Prancūzija
         Monpeljė – 10 Bft, 12.23 07:00–14:00
       Pietryčių Prancūzija
         Avinjonas – 9 Bft, 12.23 14:00
 Austrija:
-  • 12.23 12:00 – 12.23 14:00 — gūsiai iki 9 Bft (21 m/s)
+  • 12.23 12:00 – 12.23 14:00 (tęsiasi ir vėliau) — gūsiai iki 9 Bft (22 m/s)
       Rytų Austrija
         Viener Noištatas – 9 Bft, 12.23 12:00–14:00
 
