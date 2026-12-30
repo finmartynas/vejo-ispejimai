@@ -1,55 +1,30 @@
 Vėjo gūsių įspėjimai ≥9 Bft
-Laikotarpis: 12.29 14:00 – 12.30 07:00 (LT laiku)
+Laikotarpis: 12.30 07:00 – 12.30 14:00 (LT laiku)
 
 Airija:
-  • 12.29 14:00 – 12.30 07:00 (prasideda anksčiau, tęsiasi ir vėliau) — gūsiai iki 11 Bft (30 m/s)
-      Airija – didžioji dalis
-        Tralee – 11 Bft, 12.29 14:00–12.30 07:00
-        Dublinas – 9 Bft, 12.29 15:00–23:00
-        Korkas – 9 Bft, 12.29 16:00–17:00
-        Mayo (Castlebar) – 9 Bft, 12.30 06:00–07:00
-Anglija:
-  • 12.29 14:00 – 12.29 17:00 (prasideda anksčiau) — gūsiai iki 10 Bft (27 m/s)
-      Šiaurės Anglija
-        M6 Shap – 10 Bft, 12.29 14:00–16:00
-        Teesside – 10 Bft, 12.29 14:00–17:00
-        Niukaslas – 9 Bft, 12.29 14:00–16:00
-        Karlailas – 9 Bft, 12.29 15:00
-Velsas:
-  • 12.29 14:00 – 12.29 23:00 — gūsiai iki 10 Bft (28 m/s)
-      Rytų Velsas
-        Newtown – 10 Bft, 12.29 14:00–23:00
-      Šiaurės Velsas
-        Bangoras – 9 Bft, 12.29 18:00–19:00
-Prancūzija:
-  • 12.29 18:00 – 12.29 20:00 — gūsiai iki 10 Bft (25 m/s)
-      Pietų Prancūzija
-        Monpeljė – 10 Bft, 12.29 18:00–20:00
-Austrija:
-  • 12.29 14:00 – 12.29 23:00 (prasideda anksčiau) — gūsiai iki 10 Bft (28 m/s)
-      Rytų Austrija
-        Viener Noištatas – 10 Bft, 12.29 14:00–23:00
+  • 12.30 07:00 – 12.30 14:00 (prasideda anksčiau) — gūsiai iki 10 Bft (27 m/s)
+      Pietvakarių Airija
+        Tralee – 10 Bft, 12.30 07:00–14:00
+      Vakarų Airija
+        Mayo (Castlebar) – 9 Bft, 12.30 08:00
 Lamanšas:
-  • 12.29 23:00 – 12.30 07:00 (tęsiasi ir vėliau) — gūsiai iki 10 Bft (25 m/s)
+  • 12.30 07:00 – 12.30 10:00 (prasideda anksčiau) — gūsiai iki 10 Bft (27 m/s)
       Rytinis Lamanšas
-        Djepas–Nyhavenas – 10 Bft, 12.30 01:00–07:00
-        Doverio sąsiauris – 9 Bft, 12.29 23:00–12.30 07:00
-        Doveris–Kalė – 9 Bft, 12.29 23:00–12.30 07:00
+        Bulonė–Folkstonas – 10 Bft, 12.30 07:00–10:00
+        Djepas–Nyhavenas – 10 Bft, 12.30 07:00–09:00
+        Doverio sąsiauris – 10 Bft, 12.30 07:00–09:00
+        Doveris–Kalė – 9 Bft, 12.30 07:00–09:00
       Vakarinis Lamanšas
-        Normandijos salos – 10 Bft, 12.30 03:00–07:00
-        Laimo įlanka – 9 Bft, 12.29 23:00–12.30 03:00
-        Šerbūras–Pulas – 9 Bft, 12.29 23:00–12.30 06:00
-      +4 kitos vietos
+        Le Havras–Portsmutas – 9 Bft, 12.30 07:00–10:00
+        Normandijos salos – 9 Bft, 12.30 07:00
+      +1 kitos vietos
 Škotija:
-  • 12.30 01:00 – 12.30 06:00 — gūsiai iki 9 Bft (22 m/s)
+  • 12.30 09:00 — gūsiai iki 9 Bft (22 m/s)
       Centrinė Škotija
-        Fort William – 9 Bft, 12.30 01:00–06:00
+        Fort William – 9 Bft, 12.30 09:00
 Lenkija:
-  • 12.30 03:00 — gūsiai iki 9 Bft (21 m/s)
+  • 12.30 07:00 – 12.30 14:00 (tęsiasi ir vėliau) — gūsiai iki 9 Bft (23 m/s)
       Pietvakarių Lenkija
-        Legnica – 9 Bft, 12.30 03:00
-  • 12.30 07:00 (tęsiasi ir vėliau) — gūsiai iki 9 Bft (21 m/s)
-      Pietvakarių Lenkija
-        Legnica – 9 Bft, 12.30 07:00
+        Legnica – 9 Bft, 12.30 07:00–14:00
 
-Be įspėjimų: Ispanija, Nyderlandai, Belgija, Liuksemburgas, Vokietija, Šveicarija, Italija, Danija, Lietuva
+Be įspėjimų: Anglija, Velsas, Ispanija, Prancūzija, Nyderlandai, Belgija, Liuksemburgas, Vokietija, Austrija, Šveicarija, Italija, Danija, Lietuva
